@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Wash</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<style>
+body {margin:0; font-family:'Open Sans', sans-serif; background:#f0f2f5; color:#333;}
+/* Header */
+.hero {height:180px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;
+background: linear-gradient(-45deg, #4db6ac, #81c784, #ffb74d, #ff8a65); background-size: 400% 400%; animation: gradientBG 15s ease infinite; color:white;}
+@keyframes gradientBG {0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.hero h1 {font-family:'Poppins', sans-serif; font-size:2.5em; margin:0; display:flex; align-items:center; justify-content:center;}
+.hero h1 i {margin-right:10px;}
+.hero p {font-size:1.2em; margin-top:5px;}
+/* Services */
+.services {display:flex; flex-wrap:wrap; justify-content:center; padding:60px 20px; background:#ffffff;}
+.service {flex:1 1 200px; max-width:250px; margin:20px; text-align:center; transition: transform 0.3s;}
+.service:hover {transform: translateY(-10px);}
+.icon-circle {width:100px; height:100px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin:auto; margin-bottom:15px; font-size:40px; color:white;}
+.wash {background:linear-gradient(135deg,#4db6ac,#26a69a);}
+.express {background:linear-gradient(135deg,#ffb74d,#ff9800);}
+.dry {background:linear-gradient(135deg,#ba68c8,#9c27b0);}
+.delivery {background:linear-gradient(135deg,#42a5f5,#1e88e5);}
+.service h3 {font-family:'Poppins', sans-serif; margin-bottom:10px;}
+.service p {font-size:0.95em;}
+/* Slideshow */
+.slideshow-container {position:relative; max-width:100%; margin:auto; overflow:hidden; background:#ffffff; padding:50px 0;}
+.slides {display:none; text-align:center;}
+.slides i {font-size:80px; margin-bottom:20px; color:white; padding:30px; border-radius:50%; background:linear-gradient(135deg,#4db6ac,#26a69a);}
+.slides h3 {font-family:'Poppins', sans-serif; margin-top:15px;}
+/* Booking */
+.contact {background:#f7f7f7; padding:60px 20px; text-align:center;}
+.contact h2 {font-family:'Poppins', sans-serif; margin-bottom:30px; font-size:2em;}
+.contact form {display:inline-block; background:white; padding:30px; border-radius:10px; box-shadow:0 4px 20px rgba(0,0,0,0.1);}
+.contact input, .contact textarea {padding:12px; margin:10px 0; width:250px; border-radius:6px; border:1px solid #ccc;}
+.contact button {padding:12px 25px; border:none; border-radius:6px; background:linear-gradient(135deg,#4db6ac,#26a69a); color:white; cursor:pointer; font-size:1em; transition:0.3s;}
+.contact button:hover {background:linear-gradient(135deg,#26a69a,#4db6ac);}
+.contact a {display:inline-block; padding:12px 25px; background:linear-gradient(135deg,#ffb74d,#ff9800); color:white; text-decoration:none; border-radius:6px; margin-top:10px;}
+.contact a:hover {background:linear-gradient(135deg,#ff9800,#ffb74d);}
+.footer {text-align:center; padding:20px; background:#222; color:white; font-size:0.9em;}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<section class="hero">
+    <h1><i class="fas fa-tshirt"></i>Quick Wash</h1>
+    <p>Fast & Clean Laundry Service</p>
+</section>
+
+<!-- Services -->
+<section class="services">
+    <div class="service">
+        <div class="icon-circle wash"><i class="fas fa-tshirt"></i></div>
+        <h3>Wash & Fold</h3>
+        <p>Quick and efficient laundry service for all clothes.</p>
+    </div>
+    <div class="service">
+        <div class="icon-circle express"><i class="fas fa-stopwatch"></i></div>
+        <h3>Express Service</h3>
+        <p>Get your laundry done in record time.</p>
+    </div>
+    <div class="service">
+        <div class="icon-circle dry"><i class="fas fa-spray-can"></i></div>
+        <h3>Dry Cleaning</h3>
+        <p>Professional care for delicate fabrics.</p>
+    </div>
+    <div class="service">
+        <div class="icon-circle delivery"><i class="fas fa-truck"></i></div>
+        <h3>Pickup & Delivery</h3>
+        <p>We pick up and deliver your laundry.</p>
+    </div>
+</section>
+
+<!-- Slideshow -->
+<section class="slideshow-container">
+    <div class="slides">
+        <i class="fas fa-tshirt"></i>
+        <h3>Washing Clothes</h3>
+    </div>
+    <div class="slides">
+        <i class="fas fa-iron"></i>
+        <h3>Ironing Clothes</h3>
+    </div>
+    <div class="slides">
+        <i class="fas fa-box"></i>
+        <h3>Folding & Packaging</h3>
+    </div>
+    <div class="slides">
+        <i class="fas fa-truck"></i>
+        <h3>Delivery Service</h3>
+    </div>
+</section>
+
+<!-- Booking -->
+<section class="contact">
+    <h2>Book Your Laundry</h2>
+    <p><a href="https://wa.me/917002342079" target="_blank">WhatsApp Us</a></p>
+    <form>
+        <input type="text" placeholder="Name" required><br>
+        <input type="email" placeholder="Email" required><br>
+        <input type="tel" placeholder="Phone" required><br>
+        <textarea placeholder="Address / Instructions" required></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- Contact Info -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>WhatsApp: +91 7002342079</p>
+    <p>Email: Quickwashpathsala@gmail.com</p>
+    <p>Location: Pathsala, Bajali-781325, Assam</p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2025 Quick Wash – All Rights Reserved
+</footer>
+
+<script>
+let slideIndex = 0;
+showSlides();
+function showSlides() {
+    let i;
+    let slides = document.getElementsByClassName("slides");
+    for (i = 0; i < slides.length; i++) { slides[i].style.display = "none"; }
+    slideIndex++;
+    if (slideIndex > slides.length) {slideIndex = 1}
+    slides[slideIndex-1].style.display = "block";
+    setTimeout(showSlides, 3000);
+}
+</script>
+
+</body>
+</html>
